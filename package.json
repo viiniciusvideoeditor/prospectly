@@ -1,12 +1,12 @@
 {
   "name": "prospectly",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prospectly - organize your outreach",
   "main": "main.js",
   "author": "Prospectly",
   "scripts": {
     "start": "electron .",
-    "dist": "electron-builder --win"
+    "dist": "electron-builder --win --publish never"
   },
   "devDependencies": {
     "electron": "^33.0.0",
